@@ -5,7 +5,7 @@
 version: "3"
 
 vars:
-  CHECKS: "{{.ROOT_DIR}}/.claude/rules/docs-quality/checks"
+  CHECKS: "{{.ROOT_DIR}}/.claude/skills/docs-quality-reference/checks"
   # Every tool the site tasks use sits in the default or docs group (ocx.toml).
   OCX: ocx exec -g default -g docs --
 
