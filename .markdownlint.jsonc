@@ -1,6 +1,6 @@
 {
   // The docs-quality set's own config, plus the adopter overrides below. Run: task site:docs (pnpm exec markdownlint).
-  "extends": ".claude/rules/docs-quality/checks/markdownlint.jsonc",
+  "extends": ".claude/skills/docs-quality-reference/checks/markdownlint.jsonc",
 
   // The pages hold one sentence per line, so line length is not a rule here.
   "MD013": false,
