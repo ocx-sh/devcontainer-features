@@ -1,9 +1,2 @@
 {
-  "claudeMdExcludes": [
-    "**/.claude/rules/code-docs/**",
-    "**/.claude/rules/powershell-quality/**",
-    "**/.claude/rules/shell-quality/**",
-    "**/.claude/rules/docs-quality/**",
-    "**/.claude/rules/typescript-quality/**"
-  ]
 }
